@@ -1,0 +1,2 @@
+**When I access `/wp-admin` or `/wp-login.php` I get redirected to `/login.php` resulting in a 404.**
+- Deactivate and activate the plugin to install the new rewrite rules in `.htaccess` which were introduced by our [`DoS protection`](https://github.com/netzstrategen/wordpress-core-standards/pull/36) changes.
